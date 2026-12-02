@@ -7,6 +7,7 @@ SQL Server analysis project for the `DataWarehouseAnalytics` database.
 - `database/01_create_database.sql` - creates the database and `gold` schema.
 - `database/02_create_tables.sql` - creates the three warehouse tables.
 - `database/03_export_data.sql` - generates portable INSERT statements from an existing database.
+- `database/seed_data.sql` - exported training data for all three tables.
 - `queries/analysis_queries.sql` - business analysis queries and KPI reports.
 
 ## Source database
@@ -20,6 +21,7 @@ SQL Server analysis project for the `DataWarehouseAnalytics` database.
 1. Execute `database/01_create_database.sql` in SSMS.
 2. Execute `database/02_create_tables.sql`.
 3. To preserve the source data, generate a seed script using `database/03_export_data.sql` or SSMS Generate Scripts.
-4. Execute `queries/analysis_queries.sql`.
+4. Execute `database/seed_data.sql` to load the training data.
+5. Execute `queries/analysis_queries.sql`.
 
-Raw customer and sales data is intentionally not committed to GitHub by default because it may contain sensitive information and is relatively large. Use the export script only in a private repository or after anonymizing the data.
+This repository is a training project and includes the exported database data in `database/seed_data.sql`.

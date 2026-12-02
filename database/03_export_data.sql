@@ -1,9 +1,8 @@
 USE DataWarehouseAnalytics;
 GO
 
--- Use SSMS Generate Scripts for a complete export of all three tables.
--- The following example generates INSERT statements for dim_customers.
--- Save the result as database/seed_data.sql only for a private or anonymized repository.
+-- The complete exported training data is stored in database/seed_data.sql.
+-- This query is retained as an example for exporting dim_customers only.
 
 SELECT 'INSERT INTO gold.dim_customers (customer_key, customer_id, customer_number, first_name, last_name, country, marital_status, gender, birthdate, create_date) VALUES (' +
 	   COALESCE(CAST(customer_key AS varchar(20)), 'NULL') + ', ' +
