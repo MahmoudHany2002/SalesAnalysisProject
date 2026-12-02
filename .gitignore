@@ -1,0 +1,11 @@
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+*.dacpac
+*.bacpac
+*.csv
+*.zip
+*.log
+.vs/
